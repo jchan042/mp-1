@@ -1,0 +1,254 @@
+/* always start with universal selector */
+*{
+    margin: 0;
+    box-sizing: border-box; /* prevents pattern distortion */
+}
+
+#page-wrapper{
+    width: 80vw; /* relative to parent which is the hardware (vw)*/
+    background-color: azure;
+    margin: 0 auto;
+}
+
+/* Header */
+header{
+    padding: 1%;
+    background-color: #050561;
+    color: azure;
+    text-align: center;
+}
+
+/* Two column container */
+#nav-main{
+    width: 100%; /* relative to parent which is div */
+    display: flex;
+    flex-direction: row;
+}
+
+main{
+    width: 70%;
+    height: 100vh;
+    text-align: center;
+    font-size: calc(2px + 1.5vw);
+    padding: 1% 2%
+}
+
+main *{
+    margin: 1%;
+}
+
+main ul{
+    padding-left:0; /* get rid of indentation */
+    list-style: none; /* get rid of bullets */
+    text-align: left;
+}
+
+main p{
+    line-height: 100%;
+    padding: 1%;
+    font-size: calc(2px + 1vw);
+}
+
+/* For the index.html p tag only */
+main.main-home p{
+    line-height: 100%;
+    padding: 2%;
+    font-size: calc(4px + 1.5vw);
+}
+
+main h3{
+    text-align: center;
+    margin: 2% 0;
+    font-size: calc(2px + 2vw);
+}
+
+main h4{
+    text-align: center;
+    margin: 2% 0;
+    font-size: calc(2px + 2vw);
+}
+
+main img{
+    max-width: 40%;
+}
+
+/* Specifically only for the skills page */
+main.main-skills ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: calc(10px + 1vw);
+}
+
+#main-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    margin: 5% 0;
+}
+
+/* Navigation Section */
+nav{
+    width: 30%;
+    background-color: #292977;
+}
+
+nav ul{
+    padding-left:0; /* get rid of indentation */
+    list-style: none; /* get rid of bullets */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav li{
+    border: 3px solid azure;
+    margin: 8% auto;
+    width: 80%;
+    padding: 1%;
+    text-align: center;
+}
+
+nav a{
+    display: block;
+    color: beige;
+    font-size: calc(2px + 1.2vw);
+    text-decoration: none;
+}
+
+#nav-main{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+}
+
+.logos{
+    max-width: 20%;
+}
+
+.skills{
+    height: calc(30px + 2vw); /* make sure all the images are same size */
+    width: auto;
+    max-width: 100%;
+    display: inline;
+}
+/* Calculator */
+.calculator{
+    margin-bottom: 2%;
+    display: flex;
+    justify-content: center;
+    gap: 1%;
+    margin-top: 2%;
+}
+
+/* Style the buttons as a calculator */
+.buttons{
+    gap: 0;
+    width: 10%;
+    padding: 1.2% 0;
+    border: 2px solid #292977;
+    background-color: #050561;
+    color: azure;
+    border-radius: 6px; /* make it curved */
+    margin: 0;
+}
+
+#numbers{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Decorate the input boxes */
+#numbers input {
+    padding: 2% 2%;
+    border: 2px solid #292977; /* Make an outline */
+}
+
+/* Footer */
+footer{
+    padding: 1%;
+    text-align: center;
+}
+
+/* Big, regular window screen */
+@media screen and (max-width: 1000px) {
+
+    main{
+        width: 100%;
+        padding: 1%;
+    }
+
+    main *{
+        margin: 0.5%;
+    }
+
+    main p{
+        padding: 0.5%;
+    }
+
+    main img{
+        max-width: 60%;
+    }
+
+    .calculator{
+        margin-bottom: 1%;
+        margin-top: 1%;
+    }
+
+    #main-content{
+        flex-direction: column;
+    }
+}
+
+/* Smaller window/screen */
+@media screen and (max-width: 750px) {
+    #nav-main{
+        flex-direction: column;
+    }
+
+    nav{
+        width: 100%;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    nav li{
+        width: 18%;
+        padding: 1%;
+        margin: 1%;
+    }
+
+    header{
+        text-align: center;
+    }
+
+    main{
+        padding: 2%;
+    }
+
+    main * {
+        margin: 1.5%;
+    }
+
+    main p{
+        padding: 1%;
+    }
+
+    .calculator{
+        margin-bottom: 2%;
+        margin-top: 2%;
+    }
+
+    #main-content{
+        margin: 8% 0;
+    }
+}
